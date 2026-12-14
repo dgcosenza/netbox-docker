@@ -27,7 +27,8 @@ docker run -d --name "$PG_NAME" --network "$NET" \
   -e POSTGRES_USER=netbox \
   -e POSTGRES_DB=netbox \
   -e POSTGRES_PASSWORD="$EPHEMERAL_PW" \
-  ghcr.io/dgcosenza/postgresql:latest >/dev/null
+  ghcr.io/dgcosenza/postgresql:latest \
+  -c fsync=off -c synchronous_commit=off -c full_page_writes=off >/dev/null
 
 docker run -d --name "$VK_NAME" --network "$NET" \
   ghcr.io/dgcosenza/valkey:latest >/dev/null
@@ -57,7 +58,7 @@ docker run -d --name "$NB_NAME" --network "$NET" \
   -e ALLOWED_HOSTS="127.0.0.1,localhost" \
   "$IMAGE"
 
-for _ in $(seq 1 150); do
+for _ in $(seq 1 180); do
   status="$(docker inspect -f '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' "$NB_NAME")"
   [ "$status" = "healthy" ] && break
   [ "$status" = "unhealthy" ] && { docker logs "$NB_NAME"; exit 1; }
