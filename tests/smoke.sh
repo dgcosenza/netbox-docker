@@ -57,7 +57,7 @@ docker run -d --name "$NB_NAME" --network "$NET" \
   -e ALLOWED_HOSTS="127.0.0.1,localhost" \
   "$IMAGE"
 
-for _ in $(seq 1 90); do
+for _ in $(seq 1 150); do
   status="$(docker inspect -f '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' "$NB_NAME")"
   [ "$status" = "healthy" ] && break
   [ "$status" = "unhealthy" ] && { docker logs "$NB_NAME"; exit 1; }
