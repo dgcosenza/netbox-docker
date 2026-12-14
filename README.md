@@ -54,7 +54,17 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Component | Resolved Version |
 | --- | --- |
 | NetBox | `4.7.7` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
+| Architectures | `linux/amd64, linux/arm64` |
+| Compressed size (per arch) | `amd64: 154.5 MB, arm64: 153.6 MB` |
+| Last verified build (UTC) | `2026-12-14` |
+| Published multi-arch digest | `dgcosenza/netbox@sha256:83109341b561d957787705f29d0a69abc200e71171341f10576c5d5418714959` |
+| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:83109341b561d957787705f29d0a69abc200e71171341f10576c5d5418714959` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:83109341b561d957787705f29d0a69abc200e71171341f10576c5d5418714959` |
+| Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-137992` (+20 more in CI artifacts).
 <!-- versions:end -->
 
 ---
