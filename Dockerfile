@@ -46,6 +46,8 @@ RUN set -eux; \
         -r /src/requirements.txt \
         whitenoise \
         "urllib3>=2.8.0"; \
+    /opt/netbox/venv/bin/pip install --no-cache-dir --upgrade \
+        "social-auth-core>=6.2.0"; \
     /opt/netbox/venv/bin/pip uninstall -y pip setuptools wheel || true; \
     rm -rf /opt/netbox/venv/bin/pip*
 
