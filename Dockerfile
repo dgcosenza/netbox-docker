@@ -47,7 +47,8 @@ RUN set -eux; \
         whitenoise \
         "urllib3>=2.8.0"; \
     /opt/netbox/venv/bin/pip install --no-cache-dir --upgrade \
-        "social-auth-core>=6.2.0"; \
+        "social-auth-core>=7.4.0" \
+        "social-auth-app-django>=8.3.0"; \
     /opt/netbox/venv/bin/pip uninstall -y pip setuptools wheel || true; \
     rm -rf /opt/netbox/venv/bin/pip*
 
