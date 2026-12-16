@@ -57,15 +57,15 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | NetBox | `4.7.7` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 154.5 MB, arm64: 153.6 MB` |
-| Last verified build (UTC) | `2026-12-15` |
-| Published multi-arch digest | `dgcosenza/netbox@sha256:ff9c61251036be741e72ed8845e8415663f7d479851578ffad74b948e64c282e` |
-| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:ff9c61251036be741e72ed8845e8415663f7d479851578ffad74b948e64c282e` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:ff9c61251036be741e72ed8845e8415663f7d479851578ffad74b948e64c282e` |
+| Compressed size (per arch) | `amd64: 154.5 MB, arm64: 153.7 MB` |
+| Last verified build (UTC) | `2026-12-16` |
+| Published multi-arch digest | `dgcosenza/netbox@sha256:382c3f81e9b1e06ddfff4c7f54c3fbe6d525a424a33ab385f7746ca88fdd2a84` |
+| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:382c3f81e9b1e06ddfff4c7f54c3fbe6d525a424a33ab385f7746ca88fdd2a84` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:382c3f81e9b1e06ddfff4c7f54c3fbe6d525a424a33ab385f7746ca88fdd2a84` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-137992` (+20 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+22 more in CI artifacts).
 <!-- versions:end -->
 
 ---
