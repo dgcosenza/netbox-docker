@@ -59,14 +59,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 154.5 MB, arm64: 153.7 MB` |
-| Last verified build (UTC) | `2026-12-18` |
-| Published multi-arch digest | `dgcosenza/netbox@sha256:0b7f06aaaabe22ead002804c44b164ccac38bb951147c4b650aba27fe43b2cea` |
-| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:0b7f06aaaabe22ead002804c44b164ccac38bb951147c4b650aba27fe43b2cea` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:0b7f06aaaabe22ead002804c44b164ccac38bb951147c4b650aba27fe43b2cea` |
+| Last verified build (UTC) | `2026-12-19` |
+| Published multi-arch digest | `dgcosenza/netbox@sha256:8cbf946c1856fa0f92956e4a43f01c5c6fbbdd6fe82e4ba9381b0dc4a04d82df` |
+| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:8cbf946c1856fa0f92956e4a43f01c5c6fbbdd6fe82e4ba9381b0dc4a04d82df` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:8cbf946c1856fa0f92956e4a43f01c5c6fbbdd6fe82e4ba9381b0dc4a04d82df` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (33 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (35 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+23 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+25 more in CI artifacts).
 <!-- versions:end -->
 
 ---
