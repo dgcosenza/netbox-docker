@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/netbox` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [4.7.7] - 2026-12-20
+
+### Automated Daily Build
+- Verified components: NetBox `4.7.7`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (35 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/netbox@sha256:ca1260e252d7e23b38dc329136b7cd237bdfb189935ae18f40a61777e09656fd` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [4.7.7] - 2026-12-19
 
 ### Automated Daily Build
