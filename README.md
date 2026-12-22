@@ -56,18 +56,25 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| NetBox | `4.7.7` |
+| NetBox | `4.7.8` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 154.5 MB, arm64: 153.7 MB` |
+| Compressed size (per arch) | `amd64: 154.6 MB, arm64: 153.7 MB` |
 | Last verified build (UTC) | `2026-12-22` |
-| Published multi-arch digest | `dgcosenza/netbox@sha256:0dc2cd706658f3995f636324e814616d9129980baa20494db91f3f867f85d8c7` |
-| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:0dc2cd706658f3995f636324e814616d9129980baa20494db91f3f867f85d8c7` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:0dc2cd706658f3995f636324e814616d9129980baa20494db91f3f867f85d8c7` |
+| Published multi-arch digest | `dgcosenza/netbox@sha256:c8193e4d8f362b0d570d598b8f132ead94c5c8246728e2e4693239772ee4b698` |
+| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:c8193e4d8f362b0d570d598b8f132ead94c5c8246728e2e4693239772ee4b698` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:c8193e4d8f362b0d570d598b8f132ead94c5c8246728e2e4693239772ee4b698` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (35 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (37 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+25 more in CI artifacts).
+**Recent upstream changes:**
+- [#23959](https://github.com/netbox-community/netbox/issues/23959) - Restyle the browsable REST API to match the NetBox UI and remove its dependency on the outdated Bootstrap and...
+- [#23788](https://github.com/netbox-community/netbox/issues/23788) - Avoid lock contention among concurrent REST API writes and bulk imports by updating cached counters (e.g. a d...
+- [#23406](https://github.com/netbox-community/netbox/issues/23406) - Restrict the counts displayed on the Images, Journal, Jobs, and Contacts tabs to objects the user has permiss...
+- [#23491](https://github.com/netbox-community/netbox/issues/23491) - Display the cable path of each channel subinterface in the connection panel and cable trace of a channelized...
+- [#23636](https://github.com/netbox-community/netbox/issues/23636) - Restore a data source's overdue recurring synchronization when the data source is saved, if its scheduled bac...
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+27 more in CI artifacts).
 <!-- versions:end -->
 
 ---
