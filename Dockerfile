@@ -40,15 +40,15 @@ RUN set -eux; \
     install -d /opt/netbox /opt/notices; \
     cp -a /src/netbox /opt/netbox/netbox; \
     install -m 0644 /src/LICENSE.txt /opt/notices/LICENSE.txt; \
+    sed -i -E \
+        -e 's/^social-auth-core==.*/social-auth-core>=7.4.0/' \
+        -e 's/^social-auth-app-django==.*/social-auth-app-django>=8.3.0/' \
+        /src/requirements.txt; \
     python3 -m venv /opt/netbox/venv; \
-    /opt/netbox/venv/bin/pip install --no-cache-dir --upgrade pip setuptools wheel; \
     /opt/netbox/venv/bin/pip install --no-cache-dir \
         -r /src/requirements.txt \
         whitenoise \
         "urllib3>=2.8.0"; \
-    /opt/netbox/venv/bin/pip install --no-cache-dir --upgrade \
-        "social-auth-core>=7.4.0" \
-        "social-auth-app-django>=8.3.0"; \
     /opt/netbox/venv/bin/pip uninstall -y pip setuptools wheel || true; \
     rm -rf /opt/netbox/venv/bin/pip*
 
