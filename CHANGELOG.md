@@ -9,14 +9,9 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 ### Automated Daily Build
 - Verified components: NetBox `4.7.8`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
-- Upstream changes:
-  - [#23959](https://github.com/netbox-community/netbox/issues/23959) - Restyle the browsable REST API to match the NetBox UI and remove its dependency on the outdated Bootstrap and...
-  - [#23788](https://github.com/netbox-community/netbox/issues/23788) - Avoid lock contention among concurrent REST API writes and bulk imports by updating cached counters (e.g. a d...
-  - [#23406](https://github.com/netbox-community/netbox/issues/23406) - Restrict the counts displayed on the Images, Journal, Jobs, and Contacts tabs to objects the user has permiss...
-  - [#23491](https://github.com/netbox-community/netbox/issues/23491) - Display the cable path of each channel subinterface in the connection panel and cable trace of a channelized...
-  - [#23636](https://github.com/netbox-community/netbox/issues/23636) - Restore a data source's overdue recurring synchronization when the data source is saved, if its scheduled bac...
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (37 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/netbox@sha256:c8193e4d8f362b0d570d598b8f132ead94c5c8246728e2e4693239772ee4b698` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/netbox@sha256:d2a269453b1a1e0b1ecbd1a0b5e68de286210cdb02ea4d792673dce4d5d68681` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [4.7.7] - 2026-12-21
 
 ### Automated Daily Build
