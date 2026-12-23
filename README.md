@@ -61,9 +61,9 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 154.6 MB, arm64: 153.7 MB` |
 | Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/netbox@sha256:b9e9a2a5adb64642f3f68d66371d9e3bac8390403177dd6ea0d00f9fafb93088` |
-| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:b9e9a2a5adb64642f3f68d66371d9e3bac8390403177dd6ea0d00f9fafb93088` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:b9e9a2a5adb64642f3f68d66371d9e3bac8390403177dd6ea0d00f9fafb93088` |
+| Published multi-arch digest | `dgcosenza/netbox@sha256:10b787377676f598816246cb261e8c316449ecf89ba9ba192cf5d890b14fdd52` |
+| GHCR mirror | `ghcr.io/dgcosenza/netbox@sha256:10b787377676f598816246cb261e8c316449ecf89ba9ba192cf5d890b14fdd52` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/netbox@sha256:10b787377676f598816246cb261e8c316449ecf89ba9ba192cf5d890b14fdd52` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
