@@ -10,8 +10,8 @@
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "154.6",
-    "arm64": "153.7"
+    "amd64": "154.7",
+    "arm64": "153.8"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -22,10 +22,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-28",
-  "built_at_utc": "2026-12-28T23:46:31Z",
-  "image_digest": "dgcosenza/netbox@sha256:77fb258f3a7abe5bf81027ceb25d23f9de3c2950c9792165ed31509dd22dce0f",
-  "ghcr_digest": "ghcr.io/dgcosenza/netbox@sha256:77fb258f3a7abe5bf81027ceb25d23f9de3c2950c9792165ed31509dd22dce0f",
+  "build_date": "2026-12-29",
+  "built_at_utc": "2026-12-29T21:10:17Z",
+  "image_digest": "dgcosenza/netbox@sha256:dc592ed8fcbb413aa5b3465d44cfd6d28d638aba6086962c700834884e4c7a74",
+  "ghcr_digest": "ghcr.io/dgcosenza/netbox@sha256:dc592ed8fcbb413aa5b3465d44cfd6d28d638aba6086962c700834884e4c7a74",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
