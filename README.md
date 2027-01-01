@@ -31,7 +31,9 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
-A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [NetBox](https://netboxlabs.com/oss/) — open-source IPAM and DCIM infrastructure source of truth built on Debian 13 Python 3.13 + Gunicorn. Maintained by **Daniel G. Cosenza from FNX Labs**.
+> **What it is for (DevOps, Git & Tooling):** Infrastructure source of truth combining IP Address Management (IPAM) and Data Center Infrastructure Management (DCIM) for tracking subnets, VLANs, racks, cables, and devices.
+
+A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [NetBox](https://netboxlabs.com/oss/) - open-source IPAM and DCIM infrastructure source of truth built on Debian 13 Python 3.13 + Gunicorn. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/netbox`](https://hub.docker.com/r/dgcosenza/netbox)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/netbox`](https://github.com/dgcosenza/netbox-docker/pkgs/container/netbox) (identical signed multi-arch digest)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/netbox`), **GH
 | `4` | Moving | Latest verified NetBox v4 build. |
 | `latest` | Moving | Latest verified NetBox build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -194,5 +196,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/netbox-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (NetBox):** `Apache-2.0` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/netbox-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/netbox-community/netbox/blob/main/LICENSE.txt).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/netbox-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (NetBox):** `Apache-2.0` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/netbox-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/netbox-community/netbox/blob/main/LICENSE.txt).
